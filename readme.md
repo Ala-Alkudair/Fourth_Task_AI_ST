@@ -198,21 +198,6 @@ Libraries used:
 
 ---
 
-# Expected Log Messages
-
-Some log files such as:
-
-- `realtimestt.log`
-- `scratch_main_run.log`
-
-may contain warnings or previous experimental errors.
-
-These messages do **not** affect the normal execution of the application and can safely be ignored if the assistant works correctly.
-
-Similarly, the Windows `BrokenPipeError` shown during shutdown is a known behavior of RealtimeSTT and does not indicate a program failure.
-
----
-
 # Current Limitations
 
 - Internet access is required to communicate with the Cohere API.

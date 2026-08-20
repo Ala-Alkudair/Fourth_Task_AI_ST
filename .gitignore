@@ -1,0 +1,7 @@
+.env
+*.log
+A.json
+A.srt
+A.tsv
+A.txt
+A.vtt
